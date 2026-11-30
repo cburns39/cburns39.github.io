@@ -44,13 +44,36 @@ In this example, the opening tag is `<h6>`, the content is `Heading Name`, and t
 
 ### Add CSS Styling
 CSS adds style to your elements. 
+- Format
+
+```
+css selector {
+  property: value;
+}
+```
+
+- Color
+Let's add color to all of the h1 elements.
+```
+h1 {
+  color: darkgreen;
+}
+```
 
 ## 3. Add the Projects Page
 ### Add Project List
-- Add an unordered list and image element
+- Add an unordered list with all of your projects
+```
+  <ul>
+    <li>Project 1</li>
+    <li>Project 2</li>
+    <li>Project 3</li>
+  </ul>
+```
 
 ### Add Navigation
 - Add link element on your `index.html` linking to your projects page
+`<a href = "projects.html">Projects</a>`
 
 ## 4. Push Your Code
 - `git status` to make sure you push correct files
