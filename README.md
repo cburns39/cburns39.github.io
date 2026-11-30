@@ -59,6 +59,24 @@ CSS adds style to your elements.
 - `git push` to push changes to remote repository
 
 ## 5. Deploy Your Website
-Settings -> Pages -> Choose the main branch 
+- Go to `Settings`
 
-In the future, all you need to do is push to the repository and it will automatically deploy! 
+<p align = "center">
+  <img width="800" alt="image" src="https://github.com/user-attachments/assets/172250ea-3f05-4761-823c-750f1785d748" />
+</p>
+
+- Go to the `Pages` section
+
+<p align="center">
+  <img width="300" alt="image" src="https://github.com/user-attachments/assets/45aa03ff-57da-46dd-85c3-a3f6ac48d5ae" />
+</p>
+
+- Choose the `main` branch and press `Save`
+
+<p align = "center">
+  <img width="700" alt="image" src="https://github.com/user-attachments/assets/e7739f63-64e1-4ba0-a956-cefdecd7c0c9" />
+</p>
+
+- After a couple of minutes, you can see your website at `https://your-username.github.io`! 
+
+Note: In the future, all you need to do is push to the repository and it will automatically deploy. 
