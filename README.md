@@ -10,7 +10,12 @@ Welcome! In this workshop, you will be using **GitHub Pages** to deploy your web
 
 ## 1. Fork the Repository
 The first step is to fork this repository. Forking allows you to copy someone else's repository onto your machine and make your own changes to it without affecting the original. 
-- Click the `Fork` button at the top right
+- Click the `Fork` button at the top right and press `Create a new fork`
+
+<p align="center">
+  <img width="500" alt="image" src="https://github.com/user-attachments/assets/b7714987-964c-4615-bd62-4639b5b01154" />
+</p>
+
 - Name your repo to your-username.github.io so your site lives at the root url and press green `Create fork` button
 - For example, because my username is kylelin23, I would name it to kylelin23.github.io
 
