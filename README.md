@@ -23,19 +23,21 @@ The first step is to fork this repository. Forking allows you to copy someone el
 ### Set Up
 - Press the green `<> Code` button
 - Copy the web url, we will use it later
+**- Note: Use VS Code instead of Terminal for simplicity**
 - Open Terminal
 - Run `git clone <url>` using the web url we copied
 - Open VS Code
 - Press `Open` and select the project folder (the name should be your-username.github.io)
+**- Note: Add instructions to view in local host**
 
 ### Add HTML Elements
 HTML elements are the building blocks of the webpage. Each one is a piece of content on the page. 
 They consist of an opening tag, the content, and the closing tag. The tags describe what type of element is being displayed, while the content is what is inside the element. 
 - Add a heading element
 
-`<h6>Heading Name</h6>`
+`<h3>Heading Name</h3>`
 
-In this example, the opening tag is `<h6>`, the content is `Heading Name`, and the closing tag is `</h6>`. 
+In this example, the opening tag is `<h3>`, the content is `Heading Name`, and the closing tag is `</h3>`. 
 
 - Add a paragraph element
 
@@ -57,6 +59,8 @@ css selector {
 }
 ```
 
+The CSS Selector describes where the styles are applied, while the property and value describe how the styles are applied. 
+
 - Color
 Let's add color to all of the h1 elements.
 ```
@@ -66,6 +70,7 @@ h1 {
 ```
 
 ## 3. Add the Projects Page
+**- Note: Add instructions to make a new page. Include adding boilerplate**
 ### Add Project List
 - Add an unordered list with all of your projects
 ```
@@ -79,7 +84,8 @@ h1 {
 ### Add Navigation
 - Add link element on your `index.html` linking to your projects page
 `<a href = "projects.html">Projects</a>`
-
+**- Add a back button**
+  
 ## 4. Push Your Code
 - `git status` to make sure you push correct files
 - `git add .` to add files to staging area
