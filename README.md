@@ -21,14 +21,16 @@ The first step is to fork this repository. Forking allows you to copy someone el
 
 ## 2. Design the Home Page
 ### Set Up
-- Press the green `<> Code` button
-- Copy the web url, we will use it later
-**- Note: Use VS Code instead of Terminal for simplicity**
-- Open Terminal
-- Run `git clone <url>` using the web url we copied
-- Open VS Code
-- Press `Open` and select the project folder (the name should be your-username.github.io)
-**- Note: Add instructions to view in local host**
+- Open Visual Studio Code
+- Press `Clone Git Repository...` and `Clone from GitHub`
+- Select your digital portfolio repository (the name should be your-username.github.io)
+- Choose where to save your repository and select `Select as Repository Destination`
+- Press `Open` when prompted to open the repository
+- To view the website, right click `index.html` and press `Open with Live Server`
+<p align= "center">
+  <img width="300" alt="image" src="https://github.com/user-attachments/assets/dd899172-5357-4952-b1a7-0671c9e7dde1" />
+</p>
+You can then view your website in your browser, and every time you update your code, your website will automatically refresh!
 
 ### Add HTML Elements
 HTML elements are the building blocks of the webpage. Each one is a piece of content on the page. 
