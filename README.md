@@ -86,6 +86,11 @@ h1 {
   <img width="300" alt="image" src="https://github.com/user-attachments/assets/3a408fbc-fbfc-4079-82fc-51a96e29720f" />
 </p>
 
+- Push your code to the GitHub repository
+<p align = "center">
+  <img width="300" alt="image" src="https://github.com/user-attachments/assets/f718092a-0d3d-45d3-bfe6-220e9af7797d" />
+</p>
+
 ## 4. Deploy Your Website
 - Go to `Settings`
 
