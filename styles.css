@@ -30,7 +30,9 @@ body {
     justify-content: center;
     align-items: center;
     background-color: #F7F5F2;
-    height: 100vh;
+    min-height: 100vh;
+    padding: 80px 20px 20px;
+    box-sizing: border-box;
 }
 
 .projects-container {
