@@ -1,5 +1,5 @@
 # Creating a Digital Portfolio Part 2 – GitHub Option
-Welcome! In this workshop, you will be using **GitHub Pages** to deploy your website to the internet. 
+Welcome! In this workshop, you will be using **GitHub Pages** to deploy your website to the internet.
 
 ## Overview
 - [1. Fork the repository](#1-fork-the-repository)
@@ -9,7 +9,7 @@ Welcome! In this workshop, you will be using **GitHub Pages** to deploy your web
 - [5. Deploy!](#5-deploy-your-website)
 
 ## 1. Fork the Repository
-The first step is to fork this repository. Forking allows you to copy someone else's repository onto your machine and make your own changes to it without affecting the original. 
+The first step is to fork this repository. Forking allows you to copy someone else's repository onto your machine and make your own changes to it without affecting the original.
 - Click the `Fork` button at the top right and press `Create a new fork`
 
 <p align="center">
@@ -33,13 +33,13 @@ The first step is to fork this repository. Forking allows you to copy someone el
 You can then view your website in your browser, and every time you update your code, your website will automatically refresh!
 
 ### Add HTML Elements
-HTML elements are the building blocks of the webpage. Each one is a piece of content on the page. 
-They consist of an opening tag, the content, and the closing tag. The tags describe what type of element is being displayed, while the content is what is inside the element. 
+HTML elements are the building blocks of the webpage. Each one is a piece of content on the page.
+They consist of an opening tag, the content, and the closing tag. The tags describe what type of element is being displayed, while the content is what is inside the element.
 - Add a heading element
 
 `<h3>Heading Name</h3>`
 
-In this example, the opening tag is `<h3>`, the content is `Heading Name`, and the closing tag is `</h3>`. 
+In this example, the opening tag is `<h3>`, the content is `Heading Name`, and the closing tag is `</h3>`.
 
 - Add a paragraph element
 
@@ -49,10 +49,10 @@ In this example, the opening tag is `<h3>`, the content is `Heading Name`, and t
 
 `<img src = "images/cal-poly-logo.png" width = "100"/>`
 
-- src and width are attributes, meaning that they give extra information about the element. src provides the file path to the image, while width provides the width of the image in pixels. I have added an image in the `images` folder for you to add to your website. 
+- src and width are attributes, meaning that they give extra information about the element. src provides the file path to the image, while width provides the width of the image in pixels. I have added an image in the `images` folder for you to add to your website.
 
 ### Add CSS Styling
-CSS adds style to your elements. 
+CSS adds style to your elements.
 - Format
 
 ```
@@ -61,7 +61,7 @@ css selector {
 }
 ```
 
-The CSS Selector describes where the styles are applied, while the property and value describe how the styles are applied. 
+The CSS Selector describes where the styles are applied, while the property and value describe how the styles are applied.
 
 - Color
 Let's add color to all of the h1 elements.
@@ -87,7 +87,7 @@ h1 {
 - Add link element on your `index.html` linking to your projects page
 `<a href = "projects.html">Projects</a>`
 **- Add a back button**
-  
+
 ## 4. Push Your Code
 - `git status` to make sure you push correct files
 - `git add .` to add files to staging area
@@ -113,6 +113,6 @@ h1 {
   <img width="700" alt="image" src="https://github.com/user-attachments/assets/e7739f63-64e1-4ba0-a956-cefdecd7c0c9" />
 </p>
 
-- After a couple of minutes, you can see your website at `https://your-username.github.io`! 
+- After a couple of minutes, you can see your website at `https://your-username.github.io`!
 
-Note: In the future, all you need to do is push to the repository and it will automatically deploy. 
+Note: In the future, all you need to do is push to the repository and it will automatically deploy.
