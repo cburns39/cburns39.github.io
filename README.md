@@ -4,9 +4,8 @@ Welcome! In this workshop, you will be using **GitHub Pages** to deploy your web
 ## Overview
 - [1. Fork the repository](#1-fork-the-repository)
 - [2. Design the home page](#2-design-the-home-page)
-- [3. Add the projects page](#3-add-the-projects-page)
-- [4. Push your code](#4-push-your-code)
-- [5. Deploy!](#5-deploy-your-website)
+- [3. Push your code](#3-push-your-code)
+- [4. Deploy!](#4-deploy-your-website)
 
 ## 1. Fork the Repository
 The first step is to fork this repository. Forking allows you to copy someone else's repository onto your machine and make your own changes to it without affecting the original.
@@ -64,37 +63,35 @@ css selector {
 The CSS Selector describes where the styles are applied, while the property and value describe how the styles are applied.
 
 - Color
-Let's add color to all of the h1 elements.
+Adding color to all of the h1 elements.
 ```
 h1 {
   color: darkgreen;
 }
 ```
 
-## 3. Add the Projects Page
-**- Note: Add instructions to make a new page. Include adding boilerplate**
-### Add Project List
-- Add an unordered list with all of your projects
-```
-  <ul>
-    <li>Project 1</li>
-    <li>Project 2</li>
-    <li>Project 3</li>
-  </ul>
-```
+## 3. Push Your Code
+- Go to the `Source Control` Panel (third icon on the left)
+<p align = "center">
+  <img width="300" alt="image" src="https://github.com/user-attachments/assets/b0914aac-c344-4a67-9ba2-cce8d48a1109" />
+</p>
 
-### Add Navigation
-- Add link element on your `index.html` linking to your projects page
-`<a href = "projects.html">Projects</a>`
-**- Add a back button**
+- Stage your files by pressing the `+` button next to the file
+<p align = "center">
+  <img width="300" alt="image" src="https://github.com/user-attachments/assets/a4e84196-80a6-4cff-9747-0a01339b391c" />
+</p>
 
-## 4. Push Your Code
-- `git status` to make sure you push correct files
-- `git add .` to add files to staging area
-- `git commit –m “commit message”` to commit
-- `git push` to push changes to remote repository
+- Enter in a commit message in the text box describing your changes. Make it short and to the point, like "added project description"
+<p align = "center">
+  <img width="300" alt="image" src="https://github.com/user-attachments/assets/3a408fbc-fbfc-4079-82fc-51a96e29720f" />
+</p>
 
-## 5. Deploy Your Website
+- Push your code to the GitHub repository
+<p align = "center">
+  <img width="300" alt="image" src="https://github.com/user-attachments/assets/f718092a-0d3d-45d3-bfe6-220e9af7797d" />
+</p>
+
+## 4. Deploy Your Website
 - Go to `Settings`
 
 <p align = "center">
