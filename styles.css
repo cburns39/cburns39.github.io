@@ -3,6 +3,27 @@ body {
     margin: 0;
 }
 
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    box-sizing: border-box;
+    background-color: #F7F5F2;
+    border-bottom: 1px solid #ddd;
+    z-index: 10;
+}
+
+.nav-name {
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
 .container {
     display: flex;
     flex-direction: column;
@@ -19,7 +40,7 @@ body {
     min-height: 100vh;
     align-items: center;
     gap: 100px;
-    padding: 50px 20px;
+    padding: 110px 20px 50px;
     box-sizing: border-box;
 }
 
